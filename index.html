@@ -30,30 +30,33 @@ color:var(--text);
 font-family:"Cormorant Garamond",serif;
 overflow-x:hidden;
 }
+ 
+/* WELCOME COVER */
+
 #welcomeCover {
-  position: fixed;
-  inset: 0;
-  z-index: 999999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #f8ead7;
-  overflow: hidden;
-  transition: opacity 1s ease;
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8ead7;
+    overflow: hidden;
+    transition: opacity 1s ease;
 }
 
 #welcomeCard {
-  position: relative;
-  width: min(88vw, 430px);
-  height: 90vh;
-  padding: 0;
-  border: none;
-  background: transparent;
-  cursor: pointer;
-  animation: none !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    position: relative;
+    width: min(88vw, 430px);
+    height: 90vh;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
 
 #welcomeCover img {
@@ -61,40 +64,39 @@ overflow-x:hidden;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    animation: slowZoom 15s ease-in-out infinite alternate;
+    transform-origin: center center;
+    animation: welcomeSlowZoom 12s ease-in-out infinite alternate !important;
 }
 
-@keyframes slowZoom {
-    from {
+@keyframes welcomeSlowZoom {
+    0% {
         transform: scale(1);
     }
-    to {
-        transform: scale(1.12);
+    100% {
+        transform: scale(1.15);
     }
-}
-@keyframes slowZoom {
-  from {
-    transform: scale(0.96);
-  }
-  to {
-    transform: scale(1.04);
-  }
 }
 
 #welcomeCover.opening {
-  opacity: 0;
-  pointer-events: none;
+    opacity: 0;
+    pointer-events: none;
 }
 
 #welcomeCover.opening #welcomeCard {
-  animation: cardOpening 1s ease forwards;
+    animation: cardOpening 1s ease forwards;
 }
 
 @keyframes cardOpening {
-  to {
-    transform: scale(1.35);
-    opacity: 0;
-  }
+    to {
+        transform: scale(1.35);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #welcomeCover img {
+        animation: none !important;
+    }
 }
 
 /* MOBILE MUSIC BUTTON FIX */
