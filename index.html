@@ -56,14 +56,21 @@ overflow-x:hidden;
   justify-content: center;
 }
 
-#welcomeCard img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  visibility: visible;
-  opacity: 1;
-  filter: drop-shadow(0 12px 25px #6b3b2b55);
+#welcomeCover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: slowZoom 15s ease-in-out infinite alternate;
+}
+
+@keyframes slowZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.12);
+    }
 }
 @keyframes slowZoom {
   from {
