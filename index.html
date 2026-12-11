@@ -1,4 +1,4 @@
- 
+  
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +8,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italianno&family=Alex+Brush&display=swap" rel="stylesheet">
  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +30,59 @@ color:var(--text);
 font-family:"Cormorant Garamond",serif;
 overflow-x:hidden;
 }
+#welcomeCover {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8ead7;
+  overflow: hidden;
+  transition: opacity 1s ease;
+}
 
+#welcomeCard {
+  width: min(88vw, 430px);
+  height: 90vh;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  animation: slowZoom 4s ease-in-out infinite alternate;
+}
+
+#welcomeCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 25px #6b3b2b55);
+}
+
+@keyframes slowZoom {
+  from {
+    transform: scale(0.96);
+  }
+  to {
+    transform: scale(1.04);
+  }
+}
+
+#welcomeCover.opening {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#welcomeCover.opening #welcomeCard {
+  animation: cardOpening 1s ease forwards;
+}
+
+@keyframes cardOpening {
+  to {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
 
 /* MOBILE MUSIC BUTTON FIX */
 
@@ -144,20 +197,20 @@ line-height:1.5;
 .Anubha,.Akshay{
 color:var(--maroon);
 font-family:"Great Vibes",cursive;
-font-weight:400;
-font-size:clamp(65px,12vw,100px);
+font-weight:300;
+font-size:clamp(30px,8vw,50px);
 line-height:1.2;
 }
 
 .parents-name{
-font-size:17px;
+font-size:20px;
 font-style:italic;
 margin-top:3px;
 }
 
 .with-text{
 font-family:"Great Vibes",cursive;
-font-size:35px;
+font-size:25px;
 color:var(--gold);
 margin:12px 0 4px;
 }
@@ -458,7 +511,7 @@ line-height:1.6;
 
 /* SANGEET */
 
-.sangeet-section{
+.ring-section{
 color:white;
 background:
 radial-gradient(circle at 15% 15%,#ffffff42,transparent 3%),
@@ -467,7 +520,7 @@ radial-gradient(circle at 45% 75%,#bba8ff44,transparent 4%),
 radial-gradient(ellipse at top,#51406e,#17142d 65%,#100e20);
 }
 
-.sangeet-section:before{
+.ring-section:before{
 content:"";
 position:absolute;
 inset:0;
@@ -485,23 +538,23 @@ from{opacity:.35}
 to{opacity:1}
 }
 
-.sangeet-section .section-title{color:#ffe5a5}
-.sangeet-section .script-title{color:#f4c978}
-.sangeet-section .section-small-title{color:#f4d69b}
+.ring-section .section-title{color:#ffe5a5}
+.ring-section .script-title{color:#f4c978}
+.ring-section .section-small-title{color:#f4d69b}
 
-.sangeet-section .celebration-card{
+.ring-section .celebration-card{
 background:rgba(255,255,255,.09);
 border-color:#e9c778;
 color:#fff8e9;
 backdrop-filter:blur(5px);
 }
 
-.sangeet-section .ceremony-name{color:#ffe3a3}
-.sangeet-section .ceremony-description{color:#fff8e9}
-.sangeet-section .event-detail-label{color:#f4d69b}
-.sangeet-section .event-detail-value{color:#fff0c8}
-.sangeet-section .ceremony-divider{background:#e9c778}
-.sangeet-section .sacred-footer-text{color:#f4c978}
+.ring-section .ceremony-name{color:#ffe3a3}
+.ring-section .ceremony-description{color:#fff8e9}
+.ring-section .event-detail-label{color:#f4d69b}
+.ring-section .event-detail-value{color:#fff0c8}
+.ring-section .ceremony-divider{background:#e9c778}
+.ring-section .sacred-footer-text{color:#f4c978}
 
 /* WEDDING */
 
@@ -765,15 +818,31 @@ transition:none!important;
     overflow: visible !important;
   }
 }
+
+ 
 .aa-logo {
+    width: 230px !important;
+    margin: 20px auto !important;
     display: flex !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    color: #b8860b !important;
-    margin: 15px auto !important;
-    position: relative !important;
-    z-index: 10 !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
+
+.aa-logo svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.aa-caption {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #9c702b;
+    margin-top: 5px;
+}
+
 
 .ganesha-blessing {
     display: block !important;
@@ -789,7 +858,7 @@ transition:none!important;
 
 /* RING CEREMONY, BINDAYAK & MAYRA, WEDDING HEADINGS */
 
-.sangeet-section .celebration-card .ceremony-name,
+.ring-section .celebration-card .ceremony-name,
 .BINDAYAK-MAYRA-section .ceremony-name,
 .wedding-section .celebration-card .ceremony-name {
     font-family: "Playfair Display", serif !important;
@@ -808,7 +877,7 @@ transition:none!important;
 
 /* Mobile adjustment */
 @media (max-width: 600px) {
-    .sangeet-section .celebration-card .ceremony-name,
+    .ring-section .celebration-card .ceremony-name,
     .BINDAYAK-MAYRA-section .ceremony-name,
     .wedding-section .celebration-card .ceremony-name {
         font-size: 23px !important;
@@ -961,24 +1030,56 @@ transition:none!important;
     margin-bottom: 8px;
 }
 
+
+/* FAMILY PAGE – SIDE BY SIDE LAYOUT */
+
+.families-container {
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.family-column {
+    width: 50% !important;
+    min-width: 0;
+    padding: 20px 10px;
+    box-sizing: border-box;
+}
+
+.family-column h3 {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.family-column p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* MOBILE ADJUSTMENT */
+
 @media(max-width:600px) {
     .families-container {
-        flex-direction: column;
-        gap: 22px;
+        flex-direction: row !important;
+        gap: 10px;
     }
 
     .family-column {
-        width: 100%;
-        padding: 25px 20px;
+        width: 50% !important;
+        padding: 18px 8px;
     }
 
-    .family-main-title {
-        font-size: 25px;
+    .family-column h3 {
+        font-size: 13px;
     }
 
-    .family-subtitle {
-        font-size: 36px;
-        margin-bottom: 30px;
+    .family-column p {
+        font-size: 16px;
+        line-height: 1.6;
     }
 }
 
@@ -1019,11 +1120,420 @@ transition:none!important;
     line-height: 1.8;
     margin-bottom: 12px;
 }
+/* PAGE 1 – COUPLE NAMES */
+
+.Anubha,
+.Akshay {
+    font-family: "Alex Brush", cursive !important;
+    font-size: clamp(75px, 13vw, 110px);
+    font-weight: 400;
+    color: var(--maroon);
+    line-height: 1.3;
+}
+
+/* WARDROBE PAGE – COUPLE NAMES */
+
+.wardrobe-section h3.sacred-footer-text {
+    font-family: "Alex Brush", cursive !important;
+    font-size: 43px !important;
+    font-weight: 400 !important;
+    color: var(--maroon);
+    letter-spacing: 1px;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+/* FINAL FONT SIZE FIX – PAGE 1 */
+
+.invitation-card h1.Anubha,
+.invitation-card h1.Akshay {
+    font-family: "Alex Brush", cursive !important;
+    font-size: 50px !important;
+    font-weight: 400 !important;
+    line-height: 1.1 !important;
+    color: var(--maroon) !important;
+    text-transform: none !important;
+}
+/* VIEW LOCATION PAGE – COUPLE NAMES */
+
+.event-card .couple-name-style {
+    font-family: "Alex Brush", cursive !important;
+    font-size: 50px !important;
+    font-weight: 400 !important;
+    color: var(--maroon) !important;
+    line-height: 1.2;
+    margin: 15px 0;
+    text-transform: none;
+}
+
+/* HALDI BACKGROUND */
+
+.haldi-section {
+    background:
+        linear-gradient(
+            rgba(255, 248, 205, 0.78),
+            rgba(255, 248, 205, 0.78)
+        ),
+        url("haldi.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+/* RING CEREMONY BACKGROUND */
+
+.ring-section {
+    background:
+        linear-gradient(
+            rgba(25, 18, 35, 0.68),
+            rgba(25, 18, 35, 0.72)
+        ),
+        url("ring.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+/* WEDDING BACKGROUND */
+
+.wedding-section {
+    background:
+        linear-gradient(
+            rgba(255, 247, 232, 0.78),
+            rgba(255, 247, 232, 0.78)
+        ),
+        url("wedding.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+/* KEEP TEXT AND CARDS CLEAR */
+
+.haldi-section .celebration-card,
+.wedding-section .celebration-card {
+    background: rgba(255, 253, 248, 0.90);
+}
+
+.ring-section .celebration-card {
+    background: rgba(30, 23, 43, 0.78);
+    backdrop-filter: blur(2px);
+}
+
+/* HALDI CARD BACKGROUND */
+
+.haldi-section .celebration-card {
+    background:
+        linear-gradient(
+            rgba(255, 250, 225, 0.72),
+            rgba(255, 250, 225, 0.72)
+        ),
+        url("haldi.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* RING CEREMONY CARD BACKGROUND */
+
+.ring-section .celebration-card {
+    background:
+        linear-gradient(
+            rgba(30, 20, 35, 0.68),
+            rgba(30, 20, 35, 0.68)
+        ),
+        url("ring.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* WEDDING CARD BACKGROUND */
+
+.wedding-section .celebration-card {
+    background:
+        linear-gradient(
+            rgba(255, 248, 235, 0.72),
+            rgba(255, 248, 235, 0.72)
+        ),
+        url("wedding.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+/* Remove old pink backgrounds and show new images inside cards */
+.haldi-section .celebration-card,
+.ring-section .celebration-card,
+.wedding-section .celebration-card {
+    background-color: transparent !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+ 
+
+/* Keep text visible */
+.celebration-card h2,
+.celebration-card h3,
+.celebration-card p {
+    position: relative;
+    z-index: 2;
+}
+/* Screen/page ka purana background same rakho */
+.haldi-section,
+.ring-section,
+.wedding-section {
+    background-image: none !important;
+}
+
+/* Image sirf text wale card ke andar */
+.haldi-section .celebration-card {
+    background: url("haldi.jpg") center/cover no-repeat !important;
+}
+
+.ring-section .celebration-card {
+    background: url("ring.jpg") center/cover no-repeat !important;
+}
+
+.wedding-section .celebration-card {
+    background: url("wedding.jpg") center/cover no-repeat !important;
+}
+/* Page background blur */
+.haldi-section,
+.ring-section,
+.wedding-section {
+    position: relative;
+    overflow: hidden;
+}
+
+ 
+
+.haldi-section > *,
+.ring-section > *,
+.wedding-section > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Pink background for the full section */
+.haldi-section,
+.ring-section,
+.wedding-section {
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0) !important;
+    position: relative;
+    min-height: auto;
+    padding: 40px 15px;
+}
+
+/* Image only behind the text card */
+.haldi-section .celebration-card,
+.ring-section .celebration-card,
+.wedding-section .celebration-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: rgba(255, 230, 240, 0.72) !important;
+    backdrop-filter: blur(2px);
+    border-radius: 20px;
+}
+
+/* Blurred image inside the card only */
+.haldi-section .celebration-card::before,
+.ring-section .celebration-card::before,
+.wedding-section .celebration-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(2px);
+    opacity: 0.50;
+}
+
+/* Individual event images */
+.haldi-section .celebration-card::before {
+    background-image: url("haldi.jpg");
+}
+
+.ring-section .celebration-card::before {
+    background-image: url("ring.jpg");
+}
+
+.wedding-section .celebration-card::before {
+    background-image: url("wedding.jpg");
+}
+
+/* FINAL RING CEREMONY IMAGE FIX */
+
+.ring-section .celebration-card {
+    position: relative !important;
+    isolation: isolate;
+    overflow: hidden;
+    background: rgba(30, 20, 35, 0.45) !important;
+    border: 1px solid #e9c778;
+}
+
+/* Ring image inside card only */
+.ring-section .celebration-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image: url("ring.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    filter: blur(2px);
+    opacity: 0.50
+;
+}
+
+/* Ring ceremony text clear */
+.ring-section .celebration-card h3,
+.ring-section .celebration-card p {
+    position: relative;
+    z-index: 2;
+    color: #fff8e9;
+}
+/* Images: size according to invitation page */
+.page-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.celebration-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* Haldi image */
+.haldi-section .celebration-card::before {
+    background-image: url("haldi.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Ring Ceremony image */
+.ring-section .celebration-card::before {
+    background-image: url("ring.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Wedding image */
+.wedding-section .celebration-card::before {
+    background-image: url("wedding.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+ /* FULL IMAGE COVER INSIDE ALL THREE CEREMONY CARDS */
+/* FIX: FULL IMAGE INSIDE CEREMONY CARDS */
+
+.haldi-section .celebration-card,
+.ring-section .celebration-card,
+.wedding-section .celebration-card {
+    position: relative !important;
+    overflow: hidden !important;
+    isolation: isolate;
+}
+
+/* Image layer */
+.haldi-section .celebration-card::before,
+.ring-section .celebration-card::before,
+.wedding-section .celebration-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    filter: blur(2px);
+    opacity: 0.50;
+}
+
+/* Individual images */
+.haldi-section .celebration-card::before {
+    background-image: url("haldi.jpg") !important;
+}
+
+.ring-section .celebration-card::before {
+    background-image: url("ring.jpg") !important;
+}
+
+.wedding-section .celebration-card::before {
+    background-image: url("wedding.jpg") !important;
+}
+
+/* Keep card text above image */
+.haldi-section .celebration-card > *,
+.ring-section .celebration-card > *,
+.wedding-section .celebration-card > * {
+    position: relative;
+    z-index: 1;
+}
+/* RESTORE ORIGINAL MAROON TEXT — RING CEREMONY ONLY */
+
+.ring-section .celebration-card h1,
+.ring-section .celebration-card h2,
+.ring-section .celebration-card h3,
+.ring-section .celebration-card h4,
+.ring-section .celebration-card p,
+.ring-section .celebration-card span,
+.ring-section .celebration-card div {
+    color: #800000 !important;
+}
+/* Ring Ceremony image blur fix */
+.ring-section .celebration-card::before {
+    filter: blur(2px) !important;
+    opacity: 0.75 !important;
+    transform: scale(1.03);
+}
+
+ .tap-text {
+  position: absolute;
+  bottom: 12%;
+  left: 0;
+  width: 100%;
+  color: #762b35;
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  letter-spacing: 3px;
+  text-align: center;
+  pointer-events: none;
+}
+
+#welcomeCard {
+  position: relative;
+}
+
 </style>
 </head>
 
 <body>
 
+<div id="welcomeCover">
+  <button id="welcomeCard" aria-label="Tap to open invitation">
+    <img src="welcome-card.png" alt="Anubha and Akshay wedding invitation">
+  </button>
+</div>
 <div id="petal-container"></div>
 
 <button class="music-button" id="musicToggle">♫ Play Music</button>
@@ -1054,12 +1564,55 @@ transition:none!important;
   <br>
   मंगलम्, मंगलम्, मंगलम्॥
 </div>
-<!-- AA MONOGRAM LOGO -->
+
+<!-- LUXURY AA WEDDING MONOGRAM -->
+ 
 
 <div class="aa-logo">
-    <span>AA</span>
-</div>
+  <svg viewBox="0 0 320 175" xmlns="http://www.w3.org/2000/svg">
 
+    <!-- Infinity flourish -->
+    <path d="M155 87
+      C110 15, 25 24, 24 85
+      C23 145, 105 155, 160 87
+      C215 18, 297 25, 296 87
+      C295 147, 215 155, 155 87"
+      fill="none"
+      stroke="#b58a43"
+      stroke-width="3"
+      stroke-linecap="round"/>
+
+
+<!-- FIRST CAPITAL A -->
+<text x="66" y="99"
+      font-family="Alex Brush, cursive"
+      font-size="108"
+      font-weight="400"
+      fill="#762b35">A</text>
+
+<!-- SECOND CAPITAL A -->
+<text x="191" y="137"
+      font-family="Alex Brush, cursive"
+      font-size="108"
+      font-weight="400"
+      fill="#762b35">A</text>
+
+    <!-- Heart -->
+    <path d="M153 45
+      C135 25, 115 47, 153 76
+      C191 47, 171 25, 153 45Z"
+      fill="none"
+      stroke="#b58a43"
+      stroke-width="2.5"/>
+
+    <!-- Decorative dots -->
+    <circle cx="153" cy="15" r="3" fill="#b58a43"/>
+    <circle cx="153" cy="158" r="3" fill="#b58a43"/>
+
+  </svg>
+
+  
+</div>
 <p class="ganesha-blessing">
     With Divine Blessings of Lord Ganesha
 </p>
@@ -1067,7 +1620,7 @@ transition:none!important;
 <div class="ornament">❀ ✧ ❀</div>
 
 <p class="inviting-family">
-Late Smt. Phoolwati Jain & Sh. Nemi Chand Jain
+Sh. Nemi Chand Jain & Late Smt. Phoolwati Jain 
 </p>
 
 <p class="invitation-text">
@@ -1096,7 +1649,7 @@ of the wedding of their beloved granddaughter
 <p class="wedding-location">Jaipur, Rajasthan</p>
 
 <button class="open-button" id="openInvitation">
-OPEN INVITATION <span>♡</span>
+  OPEN INVITATION <span>♡</span>
 </button>
 
 </div>
@@ -1164,9 +1717,7 @@ Join us as we celebrate our wedding festivities in jaipur!
 
 <h2 class="section-title">Sacred Celebrations</h2>
 
- 
-
-<p class="schedule-date">Saturday, 02nd January 2027 | Jaipur</p>
+<p class="sacred-footer-text">Let the celebrations begin!</p>
 
 <div class="ornamental-divider">❀ ✧ ❀</div>
 
@@ -1195,13 +1746,12 @@ Join us as we celebrate our wedding festivities in jaipur!
 
 </div>
 
-<p class="sacred-footer-text">Let the celebrations begin!</p>
 </section>
 
 
 <!-- PAGE 4: RING CEREMONY -->
 
-<section class="page-section sangeet-section">
+<section class="page-section ring-section">
 
 <div class="ornamental-divider">✧ ♫ ✧</div>
 
@@ -1344,7 +1894,7 @@ we invite you to witness the beginning of our forever.
     </div>
 
     <p class="sacred-footer-text">Dress with Love & Celebrate with Joy!</p>
-<h3 class="sacred-footer-text">Anubha & Akshay</h3>
+ 
 </section>
 
 </section>
@@ -1406,9 +1956,9 @@ we invite you to witness the beginning of our forever.
 
         <div class="assistance-list">
 
-            <p>Mukesh - 9818478173</p>
-            <p>Rakesh - 9828987805</p>
-            <p>Sukesh - 9928389215</p>
+            <p>Sh.Mukesh - 9818478173</p>
+            <p>Sh.Rakesh - 9828987805</p>
+            <p>Sh.Sukesh - 9928389215</p>
             <p>Samyak - 7023853150</p>
 
         </div>
@@ -1432,7 +1982,7 @@ we invite you to witness the beginning of our forever.
 
 <p class="event-label">THE WEDDING CEREMONY</p>
 
-<h3>Anubha & Akshay</h3>
+<h3 class="couple-name-style">Anubha & Akshay</h3>
 
 <p class="event-date">Sunday, 03 January 2027</p>
 <p class="event-time">08:15 PM onwards</p>
@@ -1817,7 +2367,19 @@ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
   }
 
 }
+ const welcomeCover = document.getElementById("welcomeCover");
+const welcomeCard = document.getElementById("welcomeCard");
 
+welcomeCard.addEventListener("click", function () {
+  welcomeCover.classList.add("opening");
+
+  setTimeout(function () {
+    welcomeCover.style.display = "none";
+    document.getElementById("openInvitation").click();
+  }, 1000);
+});
+
+ 
 
 </script>
 
