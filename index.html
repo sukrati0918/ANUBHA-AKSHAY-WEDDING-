@@ -43,22 +43,28 @@ overflow-x:hidden;
 }
 
 #welcomeCard {
+  position: relative;
   width: min(88vw, 430px);
   height: 90vh;
   padding: 0;
   border: none;
   background: transparent;
   cursor: pointer;
-  animation: slowZoom 4s ease-in-out infinite alternate;
+  animation: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 #welcomeCard img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
+  visibility: visible;
+  opacity: 1;
   filter: drop-shadow(0 12px 25px #6b3b2b55);
 }
-
 @keyframes slowZoom {
   from {
     transform: scale(0.96);
@@ -1531,7 +1537,7 @@ transition:none!important;
 
 <div id="welcomeCover">
   <button id="welcomeCard" aria-label="Tap to open invitation">
-   <img src="welcome-card" alt="Anubha and Akshay wedding invitation">
+   <img src="welcome-card.png" alt="Anubha and Akshay wedding invitation">
   </button>
 </div>
 <div id="petal-container"></div>
