@@ -93,12 +93,7 @@ overflow-x:hidden;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    #welcomeCover img {
-        animation: none !important;
-    }
-}
-
+ 
 /* MOBILE MUSIC BUTTON FIX */
 
 @media (max-width:600px){
@@ -1538,7 +1533,38 @@ transition:none!important;
 #welcomeCard {
   position: relative;
 }
+/* FINAL WELCOME CARD ZOOM FIX */
 
+#welcomeCover {
+    overflow: hidden !important;
+}
+
+#welcomeCard {
+    overflow: hidden !important;
+    transform: none;
+}
+
+#welcomeCover #welcomeCard img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    transform-origin: center center !important;
+    animation: welcomeZoom 8s ease-in-out infinite alternate !important;
+}
+
+@keyframes welcomeZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.18);
+    }
+}
+
+#welcomeCover.opening #welcomeCard {
+    animation: cardOpening 1s ease forwards !important;
+}
 </style>
 </head>
 
