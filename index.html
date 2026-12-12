@@ -1543,6 +1543,22 @@ transition:none!important;
 .footer-note .footer-credit {
     display: block;
 }
+  #welcomeCover {
+    pointer-events: auto !important;
+    z-index: 9999999 !important;
+}
+
+#welcomeCard {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    position: relative;
+    z-index: 10000000;
+    touch-action: manipulation;
+}
+
+#welcomeCard img {
+    pointer-events: none !important;
+}
 </style>
 </head>
 
@@ -2070,7 +2086,8 @@ RSVP ON WHATSAPP
 
 
 <script>
-
+const music = document.getElementById("backgroundMusic");
+const musicToggle = document.getElementById("musicToggle");
 setupScratchCard();
 
 music.play().then(() => {
@@ -2366,21 +2383,33 @@ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
 
 }
  /* WELCOME COVER - SLOW MOTION OPEN */
+  /* WELCOME COVER */
+
 const welcomeCover = document.getElementById("welcomeCover");
 const welcomeCard = document.getElementById("welcomeCard");
 
-welcomeCard.addEventListener("click", function () {
+welcomeCard.addEventListener("click", function (event) {
+
+    event.preventDefault();
+
+    console.log("Welcome card clicked!");
 
     welcomeCover.classList.add("opening");
 
-      setTimeout(function () {
+    setTimeout(function () {
+
         welcomeCover.style.display = "none";
+
         document.getElementById("invitation").classList.remove("hidden");
+
         setupScratchCard();
-        // Stay on first invitation page
+
         window.scrollTo(0, 0);
+
     }, 2500);
+
 });
+ 
 
 </script>
 
