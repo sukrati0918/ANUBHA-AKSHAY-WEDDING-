@@ -561,7 +561,7 @@ backdrop-filter:blur(5px);
 
 .ring-section .ceremony-name{color:#ffe3a3}
 .ring-section .ceremony-description{color:#fff8e9}
-.ring-section .event-detail-label{color:#f4d69b}
+.ring-section .event-detail-label{color:#92742d}
 .ring-section .event-detail-value{color:#fff0c8}
 .ring-section .ceremony-divider{background:#e9c778}
 .ring-section .sacred-footer-text{color:#f4c978}
@@ -1547,6 +1547,26 @@ transition:none!important;
     font-weight: 900 !important;
     -webkit-text-stroke: 0.5px currentColor !important;
 }
+   
+/* GOOGLE MAP PREVIEW ABOVE VIEW LOCATION */
+
+.map-preview {
+    width: 100%;
+    max-width: 380px;
+    margin: 22px auto 5px;
+    border: 2px solid #b58a43;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(80,45,25,0.15);
+}
+
+.map-preview iframe {
+    display: block;
+    width: 100%;
+    height: 200px;
+    border: 0;
+}
+
 </style>
 </head>
 
@@ -1780,7 +1800,9 @@ Join us as we celebrate our wedding festivities in jaipur!
 <p class="ceremony-description">
     <span class="glitz-groove">#Glitz & Groove</span>
     <br>
- 
+    Filled with love,laughter,joyful moments,cherished blessings
+    and the magic of a beautiful new beginning.
+</p>
 
 <div class="ceremony-divider"></div>
 
@@ -2018,11 +2040,27 @@ Jagatpura, Jaipur,<br>
 Rajasthan - 302033
 </p>
 
+
+<!-- GOOGLE MAP PREVIEW -->
+
+<div class="map-preview">
+    <iframe
+        src="https://maps.google.com/maps?q=Harika%20Bagh%20Resort%2C%20Jagatpura%2C%20Jaipur&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="200"
+        style="border:0;"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
 <a class="action-button"
 href="https://www.google.com/maps/search/?api=1&query=Harika+Bagh+Resort+Jagatpura+Jaipur"
 target="_blank" rel="noopener noreferrer">
 VIEW LOCATION
 </a>
+
 
 </div>
 </section>
