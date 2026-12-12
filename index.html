@@ -1663,9 +1663,7 @@ of the wedding of their beloved granddaughter
 </div>
 
 <p class="wedding-date">03 January 2027</p>
-<p class="wedding-location">Jaipur, Rajasthan</p>
-
- 
+<p class="wedding-location">Jaipur, Rajasthan</p> 
 
 </div>
 </header>
@@ -2072,26 +2070,10 @@ RSVP ON WHATSAPP
 
 /* OPEN INVITATION */
 
-
-
+ /* MUSIC */
 
 const music = document.getElementById("backgroundMusic");
 const musicToggle = document.getElementById("musicToggle");
-
-openButton.addEventListener("click", () => {
-
- invitation.classList.remove("hidden");
-
-setupScratchCard();
- 
-
-music.play().then(() => {
-musicToggle.textContent = "♫ Pause Music";
-}).catch(() => {
-musicToggle.textContent = "♫ Play Music";
-});
-
-});
 
 
 /* MUSIC */
