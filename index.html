@@ -1575,6 +1575,58 @@ transition:none!important;
     font-weight: 900 !important;
     -webkit-text-stroke: 0.5px #92742d !important;
 }
+   
+/* HALDI CEREMONY - VERTICAL HEIGHT & CENTER TEXT FIX */
+
+.haldi-section .celebration-card {
+    position: relative !important;
+    min-height: 650px !important;
+    width: 100% !important;
+    max-width: 570px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    padding: 65px 25px !important;
+    margin: 35px auto !important;
+
+    overflow: hidden !important;
+    isolation: isolate;
+}
+
+/* HALDI BACKGROUND IMAGE */
+.haldi-section .celebration-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image: url("haldi.jpg") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+
+    filter: blur(1px);
+    opacity: 0.65;
+}
+
+/* TEXT CENTER ALIGNMENT */
+.haldi-section .celebration-card > * {
+    position: relative;
+    z-index: 2;
+    text-align: center !important;
+}
+
+/* MOBILE HEIGHT */
+@media (max-width: 600px) {
+    .haldi-section .celebration-card {
+        min-height: 600px !important;
+        padding: 55px 18px !important;
+    }
+}
+
 </style>
 </head>
 
