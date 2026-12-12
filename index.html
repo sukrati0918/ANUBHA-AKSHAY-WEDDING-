@@ -2088,14 +2088,12 @@ RSVP ON WHATSAPP
 <script>
 const music = document.getElementById("backgroundMusic");
 const musicToggle = document.getElementById("musicToggle");
-setupScratchCard();
 
 music.play().then(() => {
-musicToggle.textContent = "♫ Pause Music";
+    musicToggle.textContent = "♫ Pause Music";
 }).catch(() => {
-musicToggle.textContent = "♫ Play Music";
+    musicToggle.textContent = "♫ Play Music";
 });
-
 
 
 /* MUSIC */
