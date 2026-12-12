@@ -2361,21 +2361,25 @@ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
 
 }
 
+
 const welcomeCover = document.getElementById("welcomeCover");
 const welcomeCard = document.getElementById("welcomeCard");
 const invitation = document.getElementById("invitation");
 
-welcomeCard.addEventListener("click", function (event) {
-    event.preventDefault();
+if (welcomeCover && welcomeCard && invitation) {
+    welcomeCard.addEventListener("click", function () {
+        welcomeCover.classList.add("opening");
 
-    welcomeCover.classList.add("opening");
+        setTimeout(function () {
+            welcomeCover.remove();
+            invitation.classList.remove("hidden");
+            invitation.style.display = "block";
+            window.scrollTo(0, 0);
 
-    setTimeout(function () {
-        welcomeCover.style.display = "none";
-        invitation.classList.remove("hidden");
-        window.scrollTo(0, 0);
-    }, 1000);
-});
+            setupScratchCard();
+        }, 1000);
+    });
+}
 
 </script>
 
