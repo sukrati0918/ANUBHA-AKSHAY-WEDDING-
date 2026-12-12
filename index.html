@@ -2380,17 +2380,20 @@ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
   }
 
 }
- const welcomeCover = document.getElementById("welcomeCover");
+
+const welcomeCover = document.getElementById("welcomeCover");
 const welcomeCard = document.getElementById("welcomeCard");
 
-welcomeCard.addEventListener("click", function () {
+welcomeCard.addEventListener("click", function (event) {
+  event.preventDefault();
+
   welcomeCover.classList.add("opening");
 
   setTimeout(function () {
     welcomeCover.style.display = "none";
-    document.getElementById("openInvitation").click();
   }, 1000);
 });
+
 
  
 
