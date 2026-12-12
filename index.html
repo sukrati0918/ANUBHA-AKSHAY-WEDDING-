@@ -42,7 +42,7 @@ overflow-x:hidden;
     justify-content: center;
     background: #f8ead7;
     overflow: hidden;
-    transition: opacity 1s ease;
+    transition: opacity 2s ease-in-out;
 }
 
 #welcomeCard {
@@ -65,7 +65,7 @@ overflow-x:hidden;
     height: 100%;
     object-fit: cover;
     transform-origin: center center;
-    animation: welcomeSlowZoom 12s ease-in-out infinite alternate !important;
+    animation: welcomeSlowZoom 12s ease-in-out infinite alternate;
 }
 
 @keyframes welcomeSlowZoom {
@@ -77,18 +77,20 @@ overflow-x:hidden;
     }
 }
 
+/* OPENING ANIMATION */
+
 #welcomeCover.opening {
     opacity: 0;
     pointer-events: none;
 }
 
 #welcomeCover.opening #welcomeCard {
-    animation: cardOpening 1s ease forwards;
+    animation: cardOpening 2s ease-in-out forwards;
 }
 
 @keyframes cardOpening {
     to {
-        transform: scale(1.35);
+        transform: scale(1.20);
         opacity: 0;
     }
 }
@@ -2073,6 +2075,7 @@ RSVP ON WHATSAPP
 <script>
 
 /* OPEN INVITATION */
+  
 
 const openButton = document.getElementById("openInvitation");
 const invitation = document.getElementById("invitation");
@@ -2384,19 +2387,20 @@ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
   }
 
 }
- const welcomeCover = document.getElementById("welcomeCover");
+ /* WELCOME COVER - SLOW MOTION OPEN */
+  const welcomeCover = document.getElementById("welcomeCover");
 const welcomeCard = document.getElementById("welcomeCard");
 
 welcomeCard.addEventListener("click", function () {
-  welcomeCover.classList.add("opening");
 
-  setTimeout(function () {
-    welcomeCover.style.display = "none";
-    document.getElementById("openInvitation").click();
-  }, 1000);
+    welcomeCover.classList.add("opening");
+
+    setTimeout(function () {
+        welcomeCover.style.display = "none";
+        window.scrollTo(0, 0);
+    }, 2500);
+
 });
-
- 
 
 </script>
 
