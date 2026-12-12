@@ -1,4 +1,4 @@
-  
+   
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -42,7 +42,7 @@ overflow-x:hidden;
     justify-content: center;
     background: #f8ead7;
     overflow: hidden;
-    transition: opacity 2.5s ease-in-out;
+    transition: opacity 1s ease;
 }
 
 #welcomeCard {
@@ -65,7 +65,7 @@ overflow-x:hidden;
     height: 100%;
     object-fit: cover;
     transform-origin: center center;
-    animation: welcomeSlowZoom 12s ease-in-out infinite alternate;
+    animation: welcomeSlowZoom 12s ease-in-out infinite alternate !important;
 }
 
 @keyframes welcomeSlowZoom {
@@ -77,20 +77,18 @@ overflow-x:hidden;
     }
 }
 
-/* OPENING ANIMATION */
-
 #welcomeCover.opening {
     opacity: 0;
     pointer-events: none;
 }
 
 #welcomeCover.opening #welcomeCard {
-    animation: cardOpening 2.5s ease-in-out forwards;
+    animation: cardOpening 1s ease forwards;
 }
 
 @keyframes cardOpening {
     to {
-        transform: scale(1.20);
+        transform: scale(1.35);
         opacity: 0;
     }
 }
@@ -1543,22 +1541,6 @@ transition:none!important;
 .footer-note .footer-credit {
     display: block;
 }
-  #welcomeCover {
-    pointer-events: auto !important;
-    z-index: 9999999 !important;
-}
-
-#welcomeCard {
-    pointer-events: auto !important;
-    cursor: pointer !important;
-    position: relative;
-    z-index: 10000000;
-    touch-action: manipulation;
-}
-
-#welcomeCard img {
-    pointer-events: none !important;
-}
 </style>
 </head>
 
@@ -1683,7 +1665,10 @@ of the wedding of their beloved granddaughter
 <p class="wedding-date">03 January 2027</p>
 <p class="wedding-location">Jaipur, Rajasthan</p>
 
- 
+<button class="open-button" id="openInvitation">
+  OPEN INVITATION <span>♡</span>
+</button>
+
 </div>
 </header>
 
@@ -2086,13 +2071,32 @@ RSVP ON WHATSAPP
 
 
 <script>
+
+/* OPEN INVITATION */
+
+const openButton = document.getElementById("openInvitation");
+const invitation = document.getElementById("invitation");
+
 const music = document.getElementById("backgroundMusic");
 const musicToggle = document.getElementById("musicToggle");
 
+openButton.addEventListener("click", () => {
+
+invitation.classList.remove("hidden");
+
+invitation.scrollIntoView({
+behavior:"smooth",
+block:"start"
+});
+
+setupScratchCard();
+
 music.play().then(() => {
-    musicToggle.textContent = "♫ Pause Music";
+musicToggle.textContent = "♫ Pause Music";
 }).catch(() => {
-    musicToggle.textContent = "♫ Play Music";
+musicToggle.textContent = "♫ Play Music";
+});
+
 });
 
 
@@ -2380,33 +2384,18 @@ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
   }
 
 }
- /* WELCOME COVER - SLOW MOTION OPEN */
-  /* WELCOME COVER */
-
-const welcomeCover = document.getElementById("welcomeCover");
+ const welcomeCover = document.getElementById("welcomeCover");
 const welcomeCard = document.getElementById("welcomeCard");
 
-welcomeCard.addEventListener("click", function (event) {
+welcomeCard.addEventListener("click", function () {
+  welcomeCover.classList.add("opening");
 
-    event.preventDefault();
-
-    console.log("Welcome card clicked!");
-
-    welcomeCover.classList.add("opening");
-
-    setTimeout(function () {
-
-        welcomeCover.style.display = "none";
-
-        document.getElementById("invitation").classList.remove("hidden");
-
-        setupScratchCard();
-
-        window.scrollTo(0, 0);
-
-    }, 2500);
-
+  setTimeout(function () {
+    welcomeCover.style.display = "none";
+    document.getElementById("openInvitation").click();
+  }, 1000);
 });
+
  
 
 </script>
