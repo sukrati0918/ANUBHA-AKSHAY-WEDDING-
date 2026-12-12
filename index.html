@@ -1674,7 +1674,7 @@ of the wedding of their beloved granddaughter
 
 <!-- INVITATION PAGES -->
 
-<main id="invitation" 
+<main id="invitation" class="hidden">
 
 <!-- PAGE 2: SAVE THE DATE -->
 
@@ -2071,24 +2071,6 @@ RSVP ON WHATSAPP
 
 <script>
 
-/* OPEN INVITATION */
-  
-
-const openButton = document.getElementById("openInvitation");
-const invitation = document.getElementById("invitation");
-
-const music = document.getElementById("backgroundMusic");
-const musicToggle = document.getElementById("musicToggle");
-
-openButton.addEventListener("click", () => {
-
-invitation.classList.remove("hidden");
-
-invitation.scrollIntoView({
-behavior:"smooth",
-block:"start"
-});
-
 setupScratchCard();
 
 music.play().then(() => {
@@ -2392,11 +2374,11 @@ welcomeCard.addEventListener("click", function () {
 
     welcomeCover.classList.add("opening");
 
-    setTimeout(function () {
+      setTimeout(function () {
         welcomeCover.style.display = "none";
-        window.scrollTo(0, 0);
+        document.getElementById("invitation").classList.remove("hidden");
+        setupScratchCard();
     }, 2500);
-
 });
 
 </script>
