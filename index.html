@@ -1575,10 +1575,12 @@ transition:none!important;
     font-weight: 900 !important;
     -webkit-text-stroke: 0.5px #92742d !important;
 }
-   
- 
-/* HALDI SECTION - FINAL FIX */
 
+/* =================================
+   HALDI CEREMONY - FINAL CORRECTION
+================================= */
+
+/* CARD SIZE AND LAYOUT */
 .haldi-section .celebration-card {
     position: relative !important;
     display: block !important;
@@ -1586,21 +1588,29 @@ transition:none!important;
     width: 100% !important;
     max-width: 570px !important;
     min-height: 780px !important;
+    height: auto !important;
 
     margin: 30px auto !important;
-    padding: 55px 25px !important;
+    padding: 65px 22px 45px !important;
 
-    text-align: center !important;
+    background: transparent !important;
+    background-image: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+
+    border: 1px solid #b59a43 !important;
+    border-radius: 18px;
     overflow: hidden !important;
     isolation: isolate;
+    text-align: center !important;
 }
 
-/* CLEAR BACKGROUND IMAGE */
+/* CLEAR, UNBLURRED IMAGE */
 .haldi-section .celebration-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: -1 !important;
 
     background-image: url("haldi.jpg") !important;
     background-size: cover !important;
@@ -1609,33 +1619,81 @@ transition:none!important;
 
     filter: none !important;
     opacity: 1 !important;
+    transform: none !important;
 }
 
-/* KEEP ALL TEXT ABOVE IMAGE */
-.haldi-section .celebration-card > * {
+/* HEADING */
+.haldi-section .celebration-card h3.ceremony-name {
     position: relative !important;
-    z-index: 1 !important;
+    z-index: 2 !important;
+
+    margin: 0 auto 18px !important;
+    padding: 0 !important;
+
+    font-size: clamp(30px, 6vw, 48px) !important;
+    line-height: 1.25 !important;
     text-align: center !important;
 }
 
-/* REMOVE EXTRA GAP AFTER HEADING */
-.haldi-section .celebration-card h3 {
-    margin-bottom: 25px !important;
+/* DESCRIPTION - REMOVE EXTRA GAP */
+.haldi-section .celebration-card p.ceremony-description {
+    position: relative !important;
+    z-index: 2 !important;
+
+    max-width: 430px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    font-size: 19px !important;
+    line-height: 1.6 !important;
+    text-align: center !important;
 }
 
-.haldi-section .celebration-card p {
-    margin-top: 10px !important;
-    margin-bottom: 12px !important;
+/* DATE, TIME AND VENUE */
+.haldi-section .celebration-card .ceremony-divider,
+.haldi-section .celebration-card .event-detail-label,
+.haldi-section .celebration-card .event-detail-value {
+    position: relative !important;
+    z-index: 2 !important;
+    text-align: center !important;
+}
+
+.haldi-section .celebration-card .ceremony-divider {
+    margin: 25px auto 18px !important;
+}
+
+.haldi-section .celebration-card .event-detail-label {
+    margin: 15px auto 3px !important;
+}
+
+.haldi-section .celebration-card .event-detail-value {
+    margin: 0 auto 8px !important;
 }
 
 /* MOBILE */
 @media (max-width: 600px) {
     .haldi-section .celebration-card {
         min-height: 720px !important;
-        padding: 45px 18px !important;
+        padding: 55px 16px 35px !important;
+    }
+
+    .haldi-section .celebration-card h3.ceremony-name {
+        font-size: 34px !important;
+        margin-bottom: 16px !important;
+    }
+
+    .haldi-section .celebration-card p.ceremony-description {
+        font-size: 17px !important;
+        line-height: 1.5 !important;
+    }
+
+    .haldi-section .celebration-card .event-detail-value {
+        font-size: 19px !important;
     }
 }
-
+   
+ 
+ 
 </style>
 </head>
 
