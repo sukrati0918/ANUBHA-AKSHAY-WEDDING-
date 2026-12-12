@@ -2079,7 +2079,6 @@ musicToggle.textContent = "♫ Pause Music";
 musicToggle.textContent = "♫ Play Music";
 });
 
-});
 
 
 /* MUSIC */
@@ -2378,6 +2377,8 @@ welcomeCard.addEventListener("click", function () {
         welcomeCover.style.display = "none";
         document.getElementById("invitation").classList.remove("hidden");
         setupScratchCard();
+        // Stay on first invitation page
+        window.scrollTo(0, 0);
     }, 2500);
 });
 
