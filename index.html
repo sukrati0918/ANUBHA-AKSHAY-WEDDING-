@@ -1671,7 +1671,7 @@ of the wedding of their beloved granddaughter
 
 <!-- INVITATION PAGES -->
 
-<main id="invitation" class="hidden">
+<main id="invitation">
 
 <!-- PAGE 2: SAVE THE DATE -->
 
@@ -2363,19 +2363,19 @@ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
 
 const welcomeCover = document.getElementById("welcomeCover");
 const welcomeCard = document.getElementById("welcomeCard");
+const invitation = document.getElementById("invitation");
 
 welcomeCard.addEventListener("click", function (event) {
-  event.preventDefault();
+    event.preventDefault();
 
-  welcomeCover.classList.add("opening");
+    welcomeCover.classList.add("opening");
 
-  setTimeout(function () {
-    welcomeCover.style.display = "none";
-  }, 1000);
+    setTimeout(function () {
+        welcomeCover.style.display = "none";
+        invitation.classList.remove("hidden");
+        window.scrollTo(0, 0);
+    }, 1000);
 });
-
-
- 
 
 </script>
 
