@@ -2082,14 +2082,10 @@ const musicToggle = document.getElementById("musicToggle");
 
 openButton.addEventListener("click", () => {
 
-invitation.classList.remove("hidden");
-
-invitation.scrollIntoView({
-behavior:"smooth",
-block:"start"
-});
+ invitation.classList.remove("hidden");
 
 setupScratchCard();
+ 
 
 music.play().then(() => {
 musicToggle.textContent = "♫ Pause Music";
