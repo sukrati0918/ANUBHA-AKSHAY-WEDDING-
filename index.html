@@ -1307,50 +1307,6 @@ transition:none!important;
     background-repeat: no-repeat !important;
     transform: none !important;
 }
- /* CEREMONY TEXT CENTER ALIGNMENT */
-
-.ring-section .celebration-card,
-.bindayak-mayra-section .celebration-card,
-.wedding-section .celebration-card {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    box-sizing: border-box;
-    padding: 35px 25px;
-}
-
-/* Keep text within its own ceremony card */
-
-.ring-section .celebration-card > *,
-.bindayak-mayra-section .celebration-card > *,
-.wedding-section .celebration-card > * {
-    position: relative;
-    z-index: 2;
-    text-align: center;
-    max-width: 100%;
-}
-
-/* Avoid text touching the card edges */
-
-.ring-section .celebration-card p,
-.bindayak-mayra-section .celebration-card p,
-.wedding-section .celebration-card p {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* Mobile alignment */
-
-@media (max-width: 600px) {
-    .ring-section .celebration-card,
-    .bindayak-mayra-section .celebration-card,
-    .wedding-section .celebration-card {
-        padding: 25px 18px;
-    }
-}
  
 </style>
 </head>
