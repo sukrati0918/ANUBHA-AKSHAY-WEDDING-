@@ -1307,12 +1307,12 @@ transition:none!important;
     background-repeat: no-repeat !important;
     transform: none !important;
 }
- 
-/* CENTER TEXT IN CEREMONY CARDS */
+ /* CEREMONY TEXT CENTER ALIGNMENT */
 
 .ring-section .celebration-card,
 .bindayak-mayra-section .celebration-card,
 .wedding-section .celebration-card {
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -1322,33 +1322,28 @@ transition:none!important;
     padding: 35px 25px;
 }
 
-/* Keep text in the middle */
+/* Keep text within its own ceremony card */
+
 .ring-section .celebration-card > *,
 .bindayak-mayra-section .celebration-card > *,
 .wedding-section .celebration-card > * {
     position: relative;
     z-index: 2;
+    text-align: center;
     max-width: 100%;
 }
 
-/* Proper spacing between text */
-.ring-section .celebration-card h1,
-.ring-section .celebration-card h2,
-.ring-section .celebration-card h3,
-.ring-section .celebration-card h4,
-.bindayak-mayra-section .celebration-card h1,
-.bindayak-mayra-section .celebration-card h2,
-.bindayak-mayra-section .celebration-card h3,
-.bindayak-mayra-section .celebration-card h4,
-.wedding-section .celebration-card h1,
-.wedding-section .celebration-card h2,
-.wedding-section .celebration-card h3,
-.wedding-section .celebration-card h4 {
-    margin: 8px 0;
-    line-height: 1.35;
+/* Avoid text touching the card edges */
+
+.ring-section .celebration-card p,
+.bindayak-mayra-section .celebration-card p,
+.wedding-section .celebration-card p {
+    margin-left: auto;
+    margin-right: auto;
 }
 
-/* Mobile spacing */
+/* Mobile alignment */
+
 @media (max-width: 600px) {
     .ring-section .celebration-card,
     .bindayak-mayra-section .celebration-card,
@@ -1356,7 +1351,7 @@ transition:none!important;
         padding: 25px 18px;
     }
 }
-
+ 
 </style>
 </head>
 
