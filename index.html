@@ -1224,81 +1224,7 @@ transition:none!important;
     height: 200px;
     border: 0;
 }
- /* SAME SIZE FOR ALL CEREMONY CARDS */
-.celebration-card {
-    width: 100%;
-    max-width: 570px;
-    min-height: 780px;
-    height: 780px;
-    margin: 0 auto;
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-}
-
-.haldi-section,
-.ring-section,
-.bindayak-mayra-section,
-.wedding-section {
-    position: relative;
-    width: 100%;
-    min-height: 780px;
-    height: 780px;
-    overflow: hidden;
-}
-
-.haldi-section::before,
-.ring-section::before,
-.bindayak-mayra-section::before,
-.wedding-section::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
-}
-
-.haldi-section::before {
-    background-image: url("haldi.jpg");
-}
-
-.ring-section::before {
-    background-image: url("ring.jpg");
-}
-
-.bindayak-mayra-section::before {
-    background-image: url("mayra.jpg");
-}
-
-.wedding-section::before {
-    background-image: url("wedding.jpg");
-}
-
-.haldi-section > *,
-.ring-section > *,
-.bindayak-mayra-section > *,
-.wedding-section > * {
-    position: relative;
-    z-index: 1;
-}
-
-@media (max-width: 600px) {
-    .celebration-card {
-        min-height: 720px;
-        height: 720px;
-    }
-
-    .haldi-section,
-    .ring-section,
-    .bindayak-mayra-section,
-    .wedding-section {
-        min-height: 720px;
-        height: 720px;
-    }
-}
- /* CEREMONY TEXT CENTER ALIGNMENT */
+   /* CEREMONY TEXT CENTER ALIGNMENT */
 
 .ring-section .celebration-card,
 .bindayak-mayra-section .celebration-card,
@@ -1342,6 +1268,88 @@ transition:none!important;
         padding: 25px 18px;
     }
 }
+ 
+/* CEREMONY CARDS - SAME SIZE */
+
+.haldi-section .celebration-card,
+.ring-section .celebration-card,
+.bindayak-mayra-section .celebration-card,
+.wedding-section .celebration-card {
+    width: 100%;
+    max-width: 570px;
+    min-height: 780px;
+    height: auto;
+    margin: 30px auto;
+    padding: 40px 25px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* IMAGE ONLY INSIDE CARD */
+
+.haldi-section .celebration-card::before,
+.ring-section .celebration-card::before,
+.bindayak-mayra-section .celebration-card::before,
+.wedding-section .celebration-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: none;
+    opacity: 1;
+}
+
+/* INDIVIDUAL CARD IMAGES */
+
+.haldi-section .celebration-card::before {
+    background-image: url("haldi.jpg");
+}
+
+.ring-section .celebration-card::before {
+    background-image: url("ring.jpg");
+}
+
+.bindayak-mayra-section .celebration-card::before {
+    background-image: url("mayra.jpg");
+}
+
+.wedding-section .celebration-card::before {
+    background-image: url("wedding.jpg");
+}
+
+/* TEXT ABOVE IMAGE */
+
+.haldi-section .celebration-card > *,
+.ring-section .celebration-card > *,
+.bindayak-mayra-section .celebration-card > *,
+.wedding-section .celebration-card > * {
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+    text-align: center;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .haldi-section .celebration-card,
+    .ring-section .celebration-card,
+    .bindayak-mayra-section .celebration-card,
+    .wedding-section .celebration-card {
+        min-height: 720px;
+        padding: 30px 18px;
+    }
+}
+
 
 </style>
 </head>
