@@ -1856,7 +1856,35 @@ transition:none!important;
         font-size: 13px !important;
     }
 }
+/* Ring aur Wedding background: remove all blur */
+.ring-section .celebration-card::before,
+.wedding-section .celebration-card::before {
+    filter: none !important;
+    -webkit-filter: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    background-size: contain !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
 
+/* Card aur text par blur band */
+.ring-section .celebration-card,
+.wedding-section .celebration-card,
+.ring-section .celebration-card *,
+.wedding-section .celebration-card * {
+    filter: none !important;
+    -webkit-filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+.ring-section .celebration-card,
+.wedding-section .celebration-card {
+    text-align: center !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
 </style>
 </head>
 
