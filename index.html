@@ -2057,6 +2057,161 @@ transition:none!important;
     opacity: 1 !important;
     z-index: -1 !important;
 }
+   
+/* =========================================
+   FINAL UNIFORM CEREMONY PAGE DESIGN
+   HALDI, RING, BINDAYAK & WEDDING
+========================================= */
+
+.haldi-section .celebration-card,
+.ring-section .celebration-card,
+.bindayak-mayra-section .celebration-card,
+.wedding-section .celebration-card {
+    position: relative !important;
+    isolation: isolate !important;
+    overflow: hidden !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    max-width: 570px !important;
+    min-height: 780px !important;
+    height: auto !important;
+
+    margin: 30px auto !important;
+    padding: 55px 22px !important;
+
+    border: 1px solid #b58a43 !important;
+    border-radius: 18px !important;
+
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+
+    text-align: center !important;
+}
+
+/* COMMON BACKGROUND IMAGE LAYER */
+
+.haldi-section .celebration-card::before,
+.ring-section .celebration-card::before,
+.bindayak-mayra-section .celebration-card::before,
+.wedding-section .celebration-card::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: -1 !important;
+
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+
+    filter: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* INDIVIDUAL IMAGES */
+
+.haldi-section .celebration-card::before {
+    background-image: url("./haldi.jpg") !important;
+}
+
+.ring-section .celebration-card::before {
+    background-image: url("./ring.jpg") !important;
+}
+
+.bindayak-mayra-section .celebration-card::before {
+    background-image: url("./mayra.jpg") !important;
+}
+
+.wedding-section .celebration-card::before {
+    background-image: url("./wedding.jpg") !important;
+}
+
+/* TEXT ABOVE IMAGE */
+
+.haldi-section .celebration-card > *,
+.ring-section .celebration-card > *,
+.bindayak-mayra-section .celebration-card > *,
+.wedding-section .celebration-card > * {
+    position: relative !important;
+    z-index: 2 !important;
+    top: 0 !important;
+    transform: none !important;
+
+    max-width: 100% !important;
+    text-align: center !important;
+
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* DESCRIPTION */
+
+.haldi-section .ceremony-description,
+.ring-section .ceremony-description,
+.bindayak-mayra-section .ceremony-description,
+.wedding-section .ceremony-description {
+    max-width: 420px !important;
+    line-height: 1.6 !important;
+    margin: 12px auto 20px !important;
+}
+
+/* DATE, TIME AND VENUE */
+
+.haldi-section .event-detail-label,
+.ring-section .event-detail-label,
+.bindayak-mayra-section .event-detail-label,
+.wedding-section .event-detail-label {
+    margin: 14px auto 3px !important;
+    font-weight: 900 !important;
+}
+
+.haldi-section .event-detail-value,
+.ring-section .event-detail-value,
+.bindayak-mayra-section .event-detail-value,
+.wedding-section .event-detail-value {
+    line-height: 1.5 !important;
+    overflow-wrap: break-word !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .haldi-section .celebration-card,
+    .ring-section .celebration-card,
+    .bindayak-mayra-section .celebration-card,
+    .wedding-section .celebration-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-height: 720px !important;
+        height: auto !important;
+
+        padding: 55px 16px 35px !important;
+        margin: 25px auto !important;
+    }
+
+    .haldi-section .ceremony-description,
+    .ring-section .ceremony-description,
+    .bindayak-mayra-section .ceremony-description,
+    .wedding-section .ceremony-description {
+        font-size: 17px !important;
+        line-height: 1.5 !important;
+    }
+
+    .haldi-section .event-detail-value,
+    .ring-section .event-detail-value,
+    .bindayak-mayra-section .event-detail-value,
+    .wedding-section .event-detail-value {
+        font-size: 18px !important;
+    }
+}
+
 </style>
 </head>
 
