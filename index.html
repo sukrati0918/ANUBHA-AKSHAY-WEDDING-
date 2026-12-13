@@ -1519,6 +1519,66 @@ transition:none!important;
     }
 }
   
+/* FINAL OVERRIDE — CEREMONY TEXT AT TOP */
+
+.haldi-section .celebration-card,
+.ring-section .celebration-card,
+.bindayak-mayra-section .celebration-card,
+.wedding-section .celebration-card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    min-height: 780px !important;
+    height: auto !important;
+    padding: 24px 18px 25px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+}
+
+/* Remove automatic vertical centering from all card children */
+.haldi-section .celebration-card > *,
+.ring-section .celebration-card > *,
+.bindayak-mayra-section .celebration-card > *,
+.wedding-section .celebration-card > * {
+    flex: 0 0 auto !important;
+    position: relative !important;
+    top: auto !important;
+    transform: none !important;
+}
+
+/* Keep text compact at the top */
+.celebration-card .ceremony-name {
+    margin: 0 0 8px !important;
+}
+
+.celebration-card .ceremony-description {
+    margin: 0 auto 8px !important;
+}
+
+.celebration-card .ceremony-divider {
+    margin: 8px auto !important;
+}
+
+.celebration-card .event-detail-label {
+    margin: 5px 0 2px !important;
+}
+
+.celebration-card .event-detail-value {
+    margin: 0 !important;
+}
+
+@media (max-width: 600px) {
+    .haldi-section .celebration-card,
+    .ring-section .celebration-card,
+    .bindayak-mayra-section .celebration-card,
+    .wedding-section .celebration-card {
+        min-height: 700px !important;
+        padding: 24px 15px 20px !important;
+        justify-content: flex-start !important;
+    }
+}
+
 </style>
 </head>
 
