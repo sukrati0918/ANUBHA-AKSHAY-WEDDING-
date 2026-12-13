@@ -1745,6 +1745,109 @@ transition:none!important;
     }
 }
 
+/* FINAL WEDDING PAGE FIT FIX */
+
+.wedding-section .celebration-card {
+    width: calc(100% - 24px) !important;
+    max-width: 470px !important;
+
+    height: auto !important;
+    min-height: 690px !important;
+
+    margin: 20px auto !important;
+    padding: 145px 30px 35px !important;
+
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+
+    text-align: center !important;
+}
+
+/* Background image */
+.wedding-section .celebration-card::before {
+    background-image: url("wedding.jpg") !important;
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* All content inside card */
+.wedding-section .celebration-card > * {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+}
+
+/* Main heading */
+.wedding-section .ceremony-name {
+    font-family: "Playfair Display", serif !important;
+    font-size: clamp(19px, 4.5vw, 25px) !important;
+    line-height: 1.35 !important;
+    margin: 0 0 8px !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Hashtag */
+.wedding-section .ceremony-hashtag {
+    font-size: 16px !important;
+    margin: 5px 0 10px !important;
+}
+
+/* Description */
+.wedding-section .ceremony-description {
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    margin: 5px auto 10px !important;
+}
+
+/* Event details */
+.wedding-section .event-detail-label {
+    font-size: 11px !important;
+    margin: 7px 0 2px !important;
+    line-height: 1.2 !important;
+}
+
+.wedding-section .event-detail-value {
+    font-size: 16px !important;
+    line-height: 1.35 !important;
+    margin: 2px 0 5px !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Divider */
+.wedding-section .ceremony-divider {
+    margin: 8px auto !important;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .wedding-section .celebration-card {
+        width: calc(100% - 24px) !important;
+        min-height: 650px !important;
+        height: auto !important;
+        padding: 135px 22px 30px !important;
+    }
+
+    .wedding-section .ceremony-name {
+        font-size: 20px !important;
+    }
+
+    .wedding-section .ceremony-description {
+        font-size: 14px !important;
+    }
+
+    .wedding-section .event-detail-value {
+        font-size: 15px !important;
+    }
+}
+
 
 </style>
 </head>
