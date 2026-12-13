@@ -1634,6 +1634,117 @@ transition:none!important;
         justify-content: center !important;
     }
 }
+ 
+/* FRONT PAGE CARD ZOOM IN - ZOOM OUT FIX */
+
+#welcomeCover img {
+    animation: welcomeSlowZoom 5s ease-in-out infinite alternate !important;
+    transform-origin: center center !important;
+    will-change: transform;
+}
+
+@keyframes welcomeSlowZoom {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.07);
+    }
+}
+
+/* RING CEREMONY - IMAGE FIT AND TEXT POSITION FIX */
+
+.ring-section .celebration-card {
+    width: 100% !important;
+    max-width: 470px !important;
+    min-height: 690px !important;
+    height: 690px !important;
+
+    box-sizing: border-box !important;
+    margin: 20px auto !important;
+    padding: 155px 38px 25px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+
+    overflow: hidden !important;
+    text-align: center !important;
+}
+
+/* Complete image fit */
+.ring-section .celebration-card::before {
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Keep all text inside image */
+.ring-section .celebration-card > * {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+}
+
+/* Heading */
+.ring-section .ceremony-name {
+    font-size: 27px !important;
+    margin: 0 0 8px !important;
+}
+
+/* Description */
+.ring-section .ceremony-description {
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    margin: 0 auto 10px !important;
+}
+
+/* Divider */
+.ring-section .ceremony-divider {
+    margin: 10px auto !important;
+}
+
+/* Date, time and venue */
+.ring-section .event-detail-label {
+    margin: 7px 0 2px !important;
+    font-size: 11px !important;
+}
+
+.ring-section .event-detail-value {
+    font-size: 17px !important;
+    line-height: 1.35 !important;
+    margin: 2px 0 5px !important;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .ring-section .celebration-card {
+        width: calc(100% - 24px) !important;
+        max-width: 470px !important;
+        min-height: 650px !important;
+        height: 650px !important;
+        padding: 145px 28px 20px !important;
+    }
+
+    .ring-section .ceremony-name {
+        font-size: 23px !important;
+    }
+
+    .ring-section .ceremony-description {
+        font-size: 13px !important;
+    }
+
+    .ring-section .event-detail-value {
+        font-size: 15px !important;
+    }
+}
+
 
 </style>
 </head>
