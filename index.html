@@ -1578,20 +1578,59 @@ transition:none!important;
         justify-content: flex-start !important;
     }
 }
-/* Ring Ceremony - move all text down */
-.ring-section .celebration-card {
-    padding-top: 100px !important;
-}
- /* Ring Ceremony: move only the complete text content down */
-.ring-section .celebration-card {
-    justify-content: flex-start !important;
+ 
+/* FINAL RING CEREMONY FIX */
+
+/* Full background image fit */
+.ring-section .celebration-card::before {
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
 }
 
-.ring-section .celebration-card > * {
-    position: relative;
-    top: 2.0in;
-    transform: none !important;
+/* Card and text center alignment */
+.ring-section .celebration-card {
+    width: 100% !important;
+    max-width: 570px !important;
+    min-height: 780px !important;
+    height: auto !important;
+
+    margin: 30px auto !important;
+    padding: 40px 25px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
 }
+
+/* Remove unwanted text shifting */
+.ring-section .celebration-card > * {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+
+    width: 100%;
+    max-width: 100%;
+    text-align: center !important;
+}
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+    .ring-section .celebration-card {
+        width: 100% !important;
+        min-height: 720px !important;
+        padding: 30px 18px !important;
+        justify-content: center !important;
+    }
+}
+
 </style>
 </head>
 
