@@ -2269,6 +2269,82 @@ transition:none!important;
 }
 
 
+/* =====================================
+   BINDAYAK & MAYRA - MATCH HALDI CARD
+===================================== */
+
+.bindayak-mayra-section {
+    padding: 80px 20px !important;
+}
+
+.bindayak-mayra-section .celebration-card {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    width: 100% !important;
+    max-width: 570px !important;
+    min-height: 780px !important;
+    height: auto !important;
+
+    margin: 30px auto !important;
+    padding: 65px 22px 45px !important;
+
+    background: transparent !important;
+    border: 1px solid #b59a43 !important;
+    border-radius: 18px !important;
+
+    overflow: hidden !important;
+    isolation: isolate !important;
+    text-align: center !important;
+}
+
+/* MAYRA IMAGE */
+.bindayak-mayra-section .celebration-card::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: -1 !important;
+
+    background-image: url("./mayra.jpg") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+
+    filter: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* TEXT ABOVE IMAGE */
+.bindayak-mayra-section .celebration-card > * {
+    position: relative !important;
+    z-index: 2 !important;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 100% !important;
+    top: 0 !important;
+}
+
+/* MOBILE - SAME HEIGHT PROPORTION AS HALDI */
+@media (max-width: 600px) {
+    .bindayak-mayra-section {
+        padding: 60px 15px !important;
+    }
+
+    .bindayak-mayra-section .celebration-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-height: 720px !important;
+        height: auto !important;
+        padding: 55px 16px 35px !important;
+        margin: 25px auto !important;
+    }
+}
+
 </style>
 </head>
 
