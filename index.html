@@ -2018,6 +2018,45 @@ transition:none!important;
     background-position: 50% center !important;
     background-repeat: no-repeat !important;
 }
+   /* Ring & Wedding text center alignment */
+
+.ring-section .celebration-card,
+.wedding-section .celebration-card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+/* Text ko center mein rakho */
+.ring-section .celebration-card > *,
+.wedding-section .celebration-card > * {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+   /* BINDAYAK & MAYRA SINGLE PAGE BACKGROUND */
+
+.bindayak-mayra-section .celebration-card {
+    position: relative !important;
+    isolation: isolate !important;
+    overflow: hidden !important;
+    text-align: center !important;
+}
+
+.bindayak-mayra-section .celebration-card::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    background-image: url("./mayra.jpg") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    filter: none !important;
+    opacity: 1 !important;
+    z-index: -1 !important;
+}
 </style>
 </head>
 
