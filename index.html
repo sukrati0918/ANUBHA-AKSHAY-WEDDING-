@@ -1426,6 +1426,97 @@ transition:none!important;
     font-weight: 700 !important;
     -webkit-text-stroke: 0 !important;
 }
+ 
+/* FINAL FIX – ALL CEREMONY PAGES */
+
+.haldi-section .celebration-card,
+.ring-section .celebration-card,
+.bindayak-mayra-section .celebration-card,
+.wedding-section .celebration-card {
+
+    min-height: 650px !important;
+    height: auto !important;
+
+    padding: 25px 22px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    gap: 0 !important;
+}
+
+/* REDUCE TEXT SPACING */
+
+.celebration-card .ceremony-name {
+    margin: 0 0 8px !important;
+    line-height: 1.25 !important;
+}
+
+.celebration-card .ceremony-description {
+    margin: 5px auto 8px !important;
+    line-height: 1.35 !important;
+}
+
+.celebration-card .ceremony-divider {
+    margin: 8px auto !important;
+}
+
+.celebration-card .event-detail-label {
+    margin: 5px 0 2px !important;
+    line-height: 1.2 !important;
+}
+
+.celebration-card .event-detail-value {
+    margin: 0 !important;
+    line-height: 1.3 !important;
+}
+
+/* KEEP BACKGROUND PHOTO VISIBLE */
+
+.haldi-section .celebration-card::before,
+.ring-section .celebration-card::before,
+.bindayak-mayra-section .celebration-card::before,
+.wedding-section .celebration-card::before {
+
+    background-position: center center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/* MOBILE FIX */
+
+@media(max-width:600px) {
+
+    .haldi-section .celebration-card,
+    .ring-section .celebration-card,
+    .bindayak-mayra-section .celebration-card,
+    .wedding-section .celebration-card {
+
+        min-height: 600px !important;
+        padding: 22px 16px !important;
+    }
+
+    .celebration-card .ceremony-name {
+        font-size: 22px !important;
+    }
+
+    .celebration-card .ceremony-description {
+        font-size: 16px !important;
+        line-height: 1.35 !important;
+    }
+
+    .celebration-card .event-detail-value {
+        font-size: 17px !important;
+        line-height: 1.3 !important;
+    }
+
+    .celebration-card .event-detail-label {
+        font-size: 11px !important;
+    }
+}
+
 </style>
 </head>
 
