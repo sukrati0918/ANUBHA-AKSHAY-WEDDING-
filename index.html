@@ -1885,6 +1885,108 @@ transition:none!important;
     align-items: center !important;
     justify-content: center !important;
 }
+   
+/* ==========================================
+   FINAL FIX: RING CEREMONY & WEDDING IMAGES
+   CLEAR IMAGE + FULL FIT + NO BLUR
+========================================== */
+
+/* Ceremony cards */
+.ring-section .celebration-card,
+.wedding-section .celebration-card {
+
+    position: relative !important;
+    isolation: isolate !important;
+    overflow: hidden !important;
+
+    width: 100% !important;
+    max-width: 570px !important;
+
+    min-height: 780px !important;
+    height: auto !important;
+
+    margin: 30px auto !important;
+    padding: 55px 22px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    background: transparent !important;
+
+    border: 1px solid #b58a43 !important;
+    border-radius: 18px !important;
+
+    text-align: center !important;
+
+    filter: none !important;
+    backdrop-filter: none !important;
+}
+
+/* Image layer */
+.ring-section .celebration-card::before,
+.wedding-section .celebration-card::before {
+
+    content: "" !important;
+
+    position: absolute !important;
+    inset: 0 !important;
+
+    z-index: -1 !important;
+
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+
+    /* FULL IMAGE FIT */
+    background-size: 100% 100% !important;
+
+    /* REMOVE BLUR */
+    filter: none !important;
+    -webkit-filter: none !important;
+
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Ring ceremony image */
+.ring-section .celebration-card::before {
+    background-image: url("./ring.jpg") !important;
+}
+
+/* Wedding image */
+.wedding-section .celebration-card::before {
+    background-image: url("./wedding.jpg") !important;
+}
+
+/* Keep all content clear and above image */
+.ring-section .celebration-card > *,
+.wedding-section .celebration-card > * {
+
+    position: relative !important;
+    z-index: 2 !important;
+
+    filter: none !important;
+    -webkit-filter: none !important;
+
+    text-align: center !important;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+
+    .ring-section .celebration-card,
+    .wedding-section .celebration-card {
+
+        min-height: 680px !important;
+        padding: 45px 16px !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+}
+
 </style>
 </head>
 
