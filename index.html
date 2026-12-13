@@ -1582,7 +1582,16 @@ transition:none!important;
 .ring-section .celebration-card {
     padding-top: 100px !important;
 }
- 
+ /* Ring Ceremony: move only the complete text content down */
+.ring-section .celebration-card {
+    justify-content: flex-start !important;
+}
+
+.ring-section .celebration-card > * {
+    position: relative;
+    top: 1.5in;
+    transform: none !important;
+}
 </style>
 </head>
 
