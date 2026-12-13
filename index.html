@@ -1516,6 +1516,41 @@ transition:none!important;
         font-size: 11px !important;
     }
 }
+ /* Ceremony text ko top se start karne ke liye */
+.celebration-card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    text-align: center;
+
+    padding-top: 45px !important;
+    padding-bottom: 30px !important;
+    min-height: 780px !important;
+    height: auto !important;
+}
+
+/* Text ke beech controlled spacing */
+.celebration-card h1,
+.celebration-card h2 {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+}
+
+.celebration-card p {
+    margin-top: 6px !important;
+    margin-bottom: 10px !important;
+    line-height: 1.4 !important;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .celebration-card {
+        min-height: 700px !important;
+        padding: 30px 18px 25px !important;
+        justify-content: flex-start !important;
+    }
+}
 
 </style>
 </head>
