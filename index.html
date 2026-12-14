@@ -1854,74 +1854,44 @@ transition:none!important;
 .ring-section .celebration-card > * {
     visibility: hidden;
 }
- /* Ring Ceremony section: purple background only */
+ /* Ring Ceremony section */
 .ring-section .celebration-card {
-    background: #6b2c91 !important;
-}
-
-.ring-section .celebration-card > * {
-    display: none !important;
-}
-
-/* Hide ring image from section background */
-.ring-section .celebration-card::before,
-.ring-section .celebration-card::after {
-    display: none !important;
-    background-image: none !important;
-}
-
-/* Show only one ring image in center */
-.ring-image-section {
+    background-color: #6b2c91 !important;
+    position: relative;
     display: flex !important;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    text-align: center;
-    margin: 20px auto;
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 350px;
 }
 
-.ring-image-section img {
-    display: block;
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-    margin: 0 auto;
-    object-fit: contain;
-}
- /* Ring Ceremony section: purple background only */
-.ring-section .celebration-card {
-    background: #6b2c91 !important;
-}
-
+/* Hide text */
 .ring-section .celebration-card > * {
     display: none !important;
 }
 
-/* Section ki dono ring images hide */
-.ring-section img,
+/* Hide duplicate images */
+.ring-section img {
+    display: none !important;
+}
+
+/* Hide pseudo elements */
 .ring-section .celebration-card::before,
 .ring-section .celebration-card::after {
     display: none !important;
     content: none !important;
-    background-image: none !important;
 }
 
-/* Sirf neeche wali ring image centre mein */
+/* Hide separate image below */
 .ring-image-section {
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-    width: 100%;
-    margin: 20px auto;
+    display: none !important;
 }
 
-.ring-image-section img {
-    display: block;
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-    margin: 0 auto;
-    object-fit: contain;
+/* Show ring image in centre */
+.ring-section .celebration-card {
+    background-image: url('YOUR-RING-IMAGE-URL') !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: contain !important;
 }
 </style>
 </head>
