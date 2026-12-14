@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -1853,6 +1853,40 @@ transition:none!important;
 
 .ring-section .celebration-card > * {
     visibility: hidden;
+}
+ /* Ring Ceremony section: purple background only */
+.ring-section .celebration-card {
+    background: #6b2c91 !important;
+}
+
+.ring-section .celebration-card > * {
+    display: none !important;
+}
+
+/* Hide ring image from section background */
+.ring-section .celebration-card::before,
+.ring-section .celebration-card::after {
+    display: none !important;
+    background-image: none !important;
+}
+
+/* Show only one ring image in center */
+.ring-image-section {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.ring-image-section img {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
 }
  
 </style>
