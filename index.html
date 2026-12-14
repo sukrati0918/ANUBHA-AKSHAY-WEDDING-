@@ -1847,122 +1847,88 @@ transition:none!important;
     }
 }
 
-.ring-image-section {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
+ /* RING CEREMONY - RESTORE PURPLE BACKGROUND */
 
-.ring-image-section img {
-    width: 100%;
-    max-width: 900px;
-    height: auto;
-    object-fit: contain;
-}
-/* HIDE OLD RING CEREMONY PAGE */
-.ring-section {
-    display: none !important;
-}
-
-/* SHOW RING IMAGE PROPERLY */
-.ring-image-section {
-    display: flex !important;
-    width: 100%;
-    justify-content: center;
-    align-items: center;
-    padding: 20px 12px;
-}
-
-.ring-image-section img {
-    display: block;
-    width: 100%;
-    max-width: 900px;
-    height: auto;
-    object-fit: contain;
-}
- /* Hide Ring Ceremony text section */
-.ring-section {
-    display: none !important;
-}
-
-/* Show only Ring Ceremony image */
-.ring-image-section {
-    display: flex !important;
-}
- /* RING CEREMONY TEXT HIDE */
-.page-section.ring-section {
-    display: none !important;
-}
-
-/* RING IMAGE SHOW */
 .ring-image-section {
     display: block !important;
     width: 100% !important;
-    height: auto !important;
-    padding: 0 !important;
+    min-height: 100vh !important;
+    padding: 50px 15px !important;
     margin: 0 !important;
-    overflow: visible !important;
+    background: #E6D5F2 !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
 }
 
 .ring-image-section img {
     display: block !important;
     width: 100% !important;
-    max-width: 100% !important;
+    max-width: 900px !important;
     height: auto !important;
+    margin: 0 auto !important;
     object-fit: contain !important;
 }
- /* HIDE RING CEREMONY TEXT SECTION COMPLETELY */
 
-.page-section.ring-section {
-    display: none !important;
+/* MOBILE */
+@media (max-width: 600px) {
+    .ring-image-section {
+        min-height: 100vh !important;
+        padding: 35px 0 !important;
+        background: #E6D5F2 !important;
+    }
+
+    .ring-image-section img {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
 }
-
-/* SHOW ONLY RING CEREMONY IMAGE */
+}
+ /* ROYAL PURPLE BACKGROUND - RING IMAGE */
 
 .ring-image-section {
-    display: block !important;
+    position: relative !important;
+    isolation: isolate !important;
     width: 100% !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    text-align: center;
+    min-height: 100vh !important;
+    background:
+        radial-gradient(circle at 15% 15%, #ffffff42, transparent 3%),
+        radial-gradient(circle at 85% 25%, #ffdf8c66, transparent 4%),
+        radial-gradient(circle at 45% 75%, #bba8ff44, transparent 4%),
+        radial-gradient(ellipse at top, #51406e, #17142d 65%, #100e20) !important;
+    padding: 40px 0 !important;
+    overflow: hidden !important;
 }
 
+.ring-image-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 20% 25%, #ffe5a455 0 2px, transparent 4px),
+        radial-gradient(circle at 75% 40%, #fff1bd77 0 2px, transparent 5px),
+        radial-gradient(circle at 45% 65%, #e5c6ff55 0 2px, transparent 5px);
+    background-size: 110px 110px;
+    animation: ringGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes ringGlow {
+    from { opacity: .35; }
+    to { opacity: 1; }
+}
+
+/* IMAGE SAME RAHEGI */
+
 .ring-image-section img {
+    position: relative !important;
+    z-index: 1 !important;
     display: block !important;
     width: 100% !important;
-    max-width: 100% !important;
+    max-width: 900px !important;
     height: auto !important;
     object-fit: contain !important;
     margin: 0 auto !important;
-}
- /* RING CEREMONY - MOBILE FULL WIDTH FIX */
-
-@media (max-width: 600px) {
-    .ring-section {
-        width: 100% !important;
-        padding: 50px 0 !important;
-        overflow: hidden !important;
-    }
-
-    .ring-section .ring-image-card {
-        width: 100% !important;
-        max-width: 100% !important;
-        height: 780px !important;
-        min-height: 780px !important;
-        margin: 20px 0 !important;
-        padding: 0 !important;
-        overflow: visible !important;
-    }
-
-    .ring-section .ring-image-card img {
-        display: block !important;
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: contain !important;
-        object-position: center center !important;
-    }
 }
 </style>
 </head>
