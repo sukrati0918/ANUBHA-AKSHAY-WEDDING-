@@ -1937,19 +1937,21 @@ transition:none!important;
     object-fit: contain !important;
     margin: 0 auto !important;
 }
- /* RING CEREMONY IMAGE ONLY - SAME SIZE AS HALDI CARD */
+/* RING CEREMONY IMAGE - MATCH HALDI CARD */
 
 .ring-section {
     display: block !important;
+    width: 100% !important;
     padding: 60px 15px !important;
     background: var(--cream) !important;
+    text-align: center !important;
 }
 
 .ring-section .ring-image-card {
     width: 100% !important;
     max-width: 570px !important;
-    min-height: 0 !important;
     height: auto !important;
+    min-height: 0 !important;
     margin: 30px auto !important;
     padding: 0 !important;
     border: none !important;
@@ -1972,56 +1974,6 @@ transition:none!important;
     margin: 0 auto !important;
 }
 
-/* Mobile */
-@media (max-width: 600px) {
-    .ring-section {
-        padding: 60px 15px !important;
-    }
-
-    .ring-section .ring-image-card {
-        width: 100% !important;
-        margin: 20px auto !important;
-    }
-}
- 
-/* RING IMAGE - SAME SIZE AS HALDI CARD */
-
-.ring-section {
-    display: block !important;
-    width: 100% !important;
-    padding: 80px 20px !important;
-    background: var(--cream) !important;
-    text-align: center !important;
-}
-
-.ring-section .ring-image-card {
-    width: 100% !important;
-    max-width: 570px !important;
-    height: 780px !important;
-    min-height: 780px !important;
-    margin: 30px auto !important;
-    padding: 0 !important;
-    border: none !important;
-    background: transparent !important;
-    box-shadow: none !important;
-    overflow: hidden !important;
-    position: relative !important;
-}
-
-.ring-section .ring-image-card::before,
-.ring-section .ring-image-card::after {
-    display: none !important;
-    content: none !important;
-}
-
-.ring-section .ring-image-card img {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: fill !important;
-    margin: 0 auto !important;
-}
-
 /* MOBILE */
 @media (max-width: 600px) {
     .ring-section {
@@ -2030,9 +1982,7 @@ transition:none!important;
 
     .ring-section .ring-image-card {
         width: 100% !important;
-        max-width: 570px !important;
-        height: 700px !important;
-        min-height: 700px !important;
+        margin: 20px auto !important;
     }
 }
 </style>
