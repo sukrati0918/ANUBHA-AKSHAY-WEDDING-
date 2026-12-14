@@ -1937,52 +1937,31 @@ transition:none!important;
     object-fit: contain !important;
     margin: 0 auto !important;
 }
-/* RING CEREMONY IMAGE - MATCH HALDI CARD */
+ /* RING CEREMONY - MOBILE FULL WIDTH FIX */
 
-.ring-section {
-    display: block !important;
-    width: 100% !important;
-    padding: 60px 15px !important;
-    background: var(--cream) !important;
-    text-align: center !important;
-}
-
-.ring-section .ring-image-card {
-    width: 100% !important;
-    max-width: 570px !important;
-    height: auto !important;
-    min-height: 0 !important;
-    margin: 30px auto !important;
-    padding: 0 !important;
-    border: none !important;
-    background: transparent !important;
-    box-shadow: none !important;
-    overflow: hidden !important;
-}
-
-.ring-section .ring-image-card::before,
-.ring-section .ring-image-card::after {
-    display: none !important;
-    content: none !important;
-}
-
-.ring-section .ring-image-card img {
-    display: block !important;
-    width: 100% !important;
-    height: auto !important;
-    object-fit: contain !important;
-    margin: 0 auto !important;
-}
-
-/* MOBILE */
 @media (max-width: 600px) {
     .ring-section {
-        padding: 60px 15px !important;
+        width: 100% !important;
+        padding: 50px 0 !important;
+        overflow: hidden !important;
     }
 
     .ring-section .ring-image-card {
         width: 100% !important;
-        margin: 20px auto !important;
+        max-width: 100% !important;
+        height: 780px !important;
+        min-height: 780px !important;
+        margin: 20px 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+    }
+
+    .ring-section .ring-image-card img {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center center !important;
     }
 }
 </style>
