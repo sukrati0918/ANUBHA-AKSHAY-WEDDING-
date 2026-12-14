@@ -1855,19 +1855,22 @@ transition:none!important;
     visibility: hidden;
 }
 
-/* RING CEREMONY */
+ 
+/* RING CEREMONY - FINAL CSS */
+
 .ring-section .celebration-card {
     background-color: #6b2c91 !important;
     background-image: url('ring.jpg') !important;
     background-repeat: no-repeat !important;
-    background-position: center center !important;
-    background-size: cover !important;
+    background-position: 50% 50% !important;
+    background-size: 115% 125% !important;
 
-    width: 100% !important;
-    height: 350px !important;
-    min-height: 350px !important;
+    width: 570px !important;
+    max-width: 100% !important;
+    height: 780px !important;
+    min-height: 780px !important;
 
-    margin: 0 !important;
+    margin: 0 auto !important;
     padding: 0 !important;
     box-sizing: border-box !important;
     overflow: hidden !important;
@@ -1879,51 +1882,33 @@ transition:none!important;
     display: none !important;
 }
 
+/* Hide duplicate images */
 .ring-section img,
 .ring-image-section {
     display: none !important;
 }
 
+/* Hide pseudo elements */
 .ring-section .celebration-card::before,
 .ring-section .celebration-card::after {
     display: none !important;
     content: none !important;
 }
 
-/* MOBILE */
+/* MOBILE RESPONSIVE */
 @media screen and (max-width: 767px) {
     .ring-section .celebration-card {
-        height: 280px !important;
-        min-height: 280px !important;
-        background-position: center center !important;
-        background-size: cover !important;
-    }
-}
-.ring-section .celebration-card {
-    background-image: url('ring.jpg') !important;
-    background-repeat: no-repeat !important;
+        width: 100% !important;
+        max-width: 570px !important;
+        height: 700px !important;
+        min-height: 700px !important;
 
-    background-position: 50% 50% !important;
-    background-size: 115% 125% !important;
-
-    width: 100% !important;
-    height: 350px !important;
-    min-height: 350px !important;
-
-    margin: 0 auto !important;
-    padding: 0 !important;
-    box-sizing: border-box !important;
-    overflow: hidden !important;
-}
-
-@media screen and (max-width: 767px) {
-    .ring-section .celebration-card {
         background-position: 50% 50% !important;
         background-size: 115% 125% !important;
-        height: 280px !important;
-        min-height: 280px !important;
     }
 }
+
+ 
 </style>
 </head>
 
