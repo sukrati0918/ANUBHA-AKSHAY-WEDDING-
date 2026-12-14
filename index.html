@@ -1847,7 +1847,57 @@ transition:none!important;
     }
 }
 
- 
+ /* RING IMAGE PAGE - FULL SCREEN BACKGROUND */
+
+.ring-image-section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 40px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 15% 15%, #ffffff42, transparent 3%),
+        radial-gradient(circle at 85% 25%, #ffdf8c66, transparent 4%),
+        radial-gradient(circle at 45% 75%, #bba8ff44, transparent 4%),
+        radial-gradient(ellipse at top, #51406e, #17142d 65%, #100e20);
+}
+
+.ring-image-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background:
+        radial-gradient(circle at 20% 25%, #ffe5a455 0 2px, transparent 4px),
+        radial-gradient(circle at 75% 40%, #fff1bd77 0 2px, transparent 5px),
+        radial-gradient(circle at 45% 65%, #e5c6ff55 0 2px, transparent 5px);
+
+    background-size: 110px 110px;
+    animation: glow 4s ease-in-out infinite alternate;
+}
+
+.ring-image-section img {
+    display: block;
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    max-width: 470px;
+    height: auto;
+    max-height: 85vh;
+
+    object-fit: contain;
+    object-position: center;
+
+    border-radius: 0;
+}
 </style>
 </head>
 
