@@ -1888,7 +1888,41 @@ transition:none!important;
     margin: 0 auto;
     object-fit: contain;
 }
- 
+ /* Ring Ceremony section: purple background only */
+.ring-section .celebration-card {
+    background: #6b2c91 !important;
+}
+
+.ring-section .celebration-card > * {
+    display: none !important;
+}
+
+/* Section ki dono ring images hide */
+.ring-section img,
+.ring-section .celebration-card::before,
+.ring-section .celebration-card::after {
+    display: none !important;
+    content: none !important;
+    background-image: none !important;
+}
+
+/* Sirf neeche wali ring image centre mein */
+.ring-image-section {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.ring-image-section img {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
 </style>
 </head>
 
