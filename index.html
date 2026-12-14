@@ -1854,17 +1854,32 @@ transition:none!important;
 .ring-section .celebration-card > * {
     visibility: hidden;
 }
- /* Ring Ceremony section */
+  
+/* RING CEREMONY - FINAL CSS */
+
 .ring-section .celebration-card {
     background-color: #6b2c91 !important;
-    position: relative;
+    background-image: url('ring.jpg') !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: 100% 100% !important;
+
+    position: relative !important;
     display: flex !important;
     justify-content: center !important;
     align-items: center !important;
-    min-height: 350px;
+
+    width: 100% !important;
+    min-height: 350px !important;
+    height: 350px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
 }
 
-/* Hide text */
+/* Hide text and inner content */
 .ring-section .celebration-card > * {
     display: none !important;
 }
@@ -1881,66 +1896,27 @@ transition:none!important;
     content: none !important;
 }
 
-/* Hide separate image below */
+/* Hide separate image section */
 .ring-image-section {
     display: none !important;
 }
 
-/* Show ring image in centre */
-.ring-section .celebration-card {
-    background-image: url('YOUR-RING-IMAGE-URL') !important;
-    background-repeat: no-repeat !important;
-    background-position: center center !important;
-    background-size: contain !important;
-}
- /* Ring Ceremony purple background */
-.ring-section .celebration-card {
-    background-color: #6b2c91 !important;
-    background-image: url('ring.jpg') !important;
-    background-repeat: no-repeat !important;
-    background-position: center center !important;
-    background-size: 100% 100% !important;
-    width: 100% !important;
-    min-height: 350px;
-    box-sizing: border-box;
-    overflow: hidden;
-}
-
-/* Hide text only */
-.ring-section .celebration-card > * {
-    display: none !important;
-}
-
-/* Hide duplicate image below */
-.ring-image-section {
-    display: none !important;
-}
- /* Mobile Responsive - Ring Ceremony */
+/* MOBILE RESPONSIVE */
 @media screen and (max-width: 767px) {
 
     .ring-section .celebration-card {
         width: 100% !important;
-        min-height: 280px !important;
         height: 280px !important;
+        min-height: 280px !important;
 
-        background-color: #6b2c91 !important;
         background-image: url('ring.jpg') !important;
         background-repeat: no-repeat !important;
         background-position: center center !important;
         background-size: 100% 100% !important;
-
-        box-sizing: border-box !important;
-        overflow: hidden !important;
     }
 
-    .ring-section .celebration-card > * {
-        display: none !important;
-    }
-
-    .ring-image-section {
-        display: none !important;
-    }
 }
+
 </style>
 </head>
 
