@@ -1990,7 +1990,29 @@ transition:none!important;
     }
 
 }
- 
+ /* =====================================
+   PAGE 1 - MOBILE ZOOM ANIMATION FIX
+===================================== */
+
+@media screen and (max-width: 767px) {
+
+    .page-1,
+    .page-1 img,
+    .page-1 .background-image {
+        transform-origin: center center !important;
+        animation-timing-function: ease-in-out !important;
+    }
+
+    .page-1 img,
+    .page-1 .background-image {
+        will-change: transform;
+        backface-visibility: hidden;
+    }
+
+    .page-1 {
+        overflow: hidden !important;
+    }
+}
 </style>
 </head>
 
